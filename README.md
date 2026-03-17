@@ -54,6 +54,23 @@ These are the areas I work with most:
 
 ---
 
+## Developer Snapshot
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Primary_Focus-Mobile%20Apps-0F172A?style=for-the-badge" alt="Primary Focus" />
+  <img src="https://img.shields.io/badge/Backend_Mindset-Scalable%20APIs-14532D?style=for-the-badge" alt="Backend Mindset" />
+  <img src="https://img.shields.io/badge/Current_Mode-Building%20%26%20Learning-7C2D12?style=for-the-badge" alt="Current Mode" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Clean_UI-06B6D4?style=flat-square&logo=flutter&logoColor=white" alt="Clean UI" />
+  <img src="https://img.shields.io/badge/Realtime_Systems-0F766E?style=flat-square&logo=socketdotio&logoColor=white" alt="Realtime Systems" />
+  <img src="https://img.shields.io/badge/Production_Thinking-DC2626?style=flat-square&logo=gitlab&logoColor=white" alt="Production Thinking" />
+  <img src="https://img.shields.io/badge/Problem_Solving-2563EB?style=flat-square&logo=codeforces&logoColor=white" alt="Problem Solving" />
+</p>
+
+---
+
 ## Tech Stack
 
 <p align="center">
@@ -69,12 +86,43 @@ These are the areas I work with most:
 
 ---
 
+## Workflow I Enjoy
+
+- **Idea to MVP**: turning rough product ideas into usable working apps
+- **Frontend to Backend**: connecting polished UI with reliable APIs
+- **Realtime Experiences**: designing fast feedback loops and live features
+- **Debug and Refine**: improving performance, fixing edge cases, and simplifying flows
+- **Ship and Iterate**: building features that can evolve cleanly over time
+
+---
+
 ## What I Like Building
 
 - Mobile apps with modern UI and reliable backend connectivity
 - Admin panels and dashboards connected to live app data
 - API-driven products with scalable features
 - Personal tools, experiments, and developer-focused projects
+
+---
+
+## Developer Mindset
+
+```text
+Build clean.
+Think scalable.
+Keep the UX smooth.
+Make the backend reliable.
+Never stop improving.
+```
+
+---
+
+## Currently Exploring
+
+- Better app architecture for long-term Flutter projects
+- More efficient backend patterns with Django and APIs
+- Cleaner authentication and secure data handling
+- Faster development workflows for real production apps
 
 ---
 
@@ -90,6 +138,19 @@ These are the areas I work with most:
   <a href="https://www.youtube.com/@thirstybot69">
     <img src="https://img.shields.io/badge/Watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" />
   </a>
+</p>
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=azrul16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azrul16&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=azrul16&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
