@@ -1,168 +1,88 @@
-<div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Azrul%20Amaline&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Backend%20Builder%20%7C%20Problem%20Solver&descAlignY=58&descSize=18)
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+clean%2C+scalable%2C+user-focused+apps;Flutter+%7C+Firebase+%7C+Django+%7C+REST+API;Shipping+mobile+experiences+with+strong+backend+logic)](https://git.io/typing-svg)
-
-</div>
-
 <p align="center">
-  <a href="mailto:azrul.amaline16@gmail.com"><img src="https://img.shields.io/badge/Email-azrul.amaline16%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://azrul.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-azrul.is--a.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.youtube.com/@thirstybot69"><img src="https://img.shields.io/badge/YouTube-@thirstybot69-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Azrul Amaline — GitHub profile" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/azrul-amaline"><img src="https://img.shields.io/badge/LinkedIn-Azrul%20Amaline-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://fb.com/azrulamaline16"><img src="https://img.shields.io/badge/Facebook-azrulamaline16-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://codeforces.com/profile/Azrul_Amaline"><img src="https://img.shields.io/badge/Codeforces-Azrul__Amaline-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-</p>
-
----
-
-## About Me
-
-I am Azrul, a developer who enjoys building mobile experiences that feel smooth on the front end and dependable on the back end. My main focus is creating practical, scalable apps with Flutter, Firebase, Django, and REST APIs.
-
-- Building mobile apps with clean UI and solid architecture
-- Turning ideas into production-ready Android experiences
-- Comfortable across app development, backend integration, and problem solving
-- Open to collaboration, freelance work, and interesting product ideas
-
----
-
-## Quick Info
-
-- Name: **Azrul Amaline**
-- Email: **azrul.amaline16@gmail.com**
-- Website: **[azrul.is-a.dev](https://azrul.is-a.dev)**
-- YouTube: **[@thirstybot69](https://www.youtube.com/@thirstybot69)**
-- Focus: **Flutter, Firebase, Django, APIs, Mobile App Development**
-
----
-
-## Core Modules
-
-These are the areas I work with most:
-
-- **Mobile Development**: Flutter, Dart, Android app workflows
-- **Backend Integration**: Django, REST API design, authentication, data flow
-- **Cloud Services**: Firebase, Firestore, push notifications, app services
-- **Real-Time Features**: WebSockets, live updates, interactive app behavior
-- **Problem Solving**: Competitive programming, debugging, optimization
-- **Design to Product**: Figma to functional, usable application interfaces
-
----
-
-## Developer Snapshot
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Primary_Focus-Mobile%20Apps-0F172A?style=for-the-badge" alt="Primary Focus" />
-  <img src="https://img.shields.io/badge/Backend_Mindset-Scalable%20APIs-14532D?style=for-the-badge" alt="Backend Mindset" />
-  <img src="https://img.shields.io/badge/Current_Mode-Building%20%26%20Learning-7C2D12?style=for-the-badge" alt="Current Mode" />
+  <img src="https://komarev.com/ghpvc/?username=Azrul16&amp;label=PROFILE%20VIEWS&amp;color=FF8A3D&amp;style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Clean_UI-06B6D4?style=flat-square&logo=flutter&logoColor=white" alt="Clean UI" />
-  <img src="https://img.shields.io/badge/Realtime_Systems-0F766E?style=flat-square&logo=socketdotio&logoColor=white" alt="Realtime Systems" />
-  <img src="https://img.shields.io/badge/Production_Thinking-DC2626?style=flat-square&logo=gitlab&logoColor=white" alt="Production Thinking" />
-  <img src="https://img.shields.io/badge/Problem_Solving-2563EB?style=flat-square&logo=codeforces&logoColor=white" alt="Problem Solving" />
-</p>
-
----
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,django,python,nodejs,git,github,cpp,figma" alt="Tech Stack" />
+  <img src="./profile/cards/02-about.svg" width="100%" alt="About me — animated chat" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/REST_API-111827?style=flat-square&logo=fastapi&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/WebSockets-0F766E?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/Security_Analysis-7C3AED?style=flat-square&logo=shield&logoColor=white" alt="Security Analysis" />
-  <img src="https://img.shields.io/badge/App_Architecture-DC2626?style=flat-square&logo=dependabot&logoColor=white" alt="App Architecture" />
-</p>
-
----
-
-## Workflow I Enjoy
-
-- **Idea to MVP**: turning rough product ideas into usable working apps
-- **Frontend to Backend**: connecting polished UI with reliable APIs
-- **Realtime Experiences**: designing fast feedback loops and live features
-- **Debug and Refine**: improving performance, fixing edge cases, and simplifying flows
-- **Ship and Iterate**: building features that can evolve cleanly over time
-
----
-
-## What I Like Building
-
-- Mobile apps with modern UI and reliable backend connectivity
-- Admin panels and dashboards connected to live app data
-- API-driven products with scalable features
-- Personal tools, experiments, and developer-focused projects
-
----
-
-## Developer Mindset
-
-```text
-Build clean.
-Think scalable.
-Keep the UX smooth.
-Make the backend reliable.
-Never stop improving.
-```
-
----
-
-## Currently Exploring
-
-- Better app architecture for long-term Flutter projects
-- More efficient backend patterns with Django and APIs
-- Cleaner authentication and secure data handling
-- Faster development workflows for real production apps
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="mailto:azrul.amaline16@gmail.com">
-    <img src="https://img.shields.io/badge/Reach%20Out%20by%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
-  </a>
-  <a href="https://azrul.is-a.dev">
-    <img src="https://img.shields.io/badge/Visit%20My%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://www.youtube.com/@thirstybot69">
-    <img src="https://img.shields.io/badge/Watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" />
-  </a>
-</p>
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=azrul16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azrul16&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="./profile/cards/03-stack.svg" width="100%" alt="Tech stack — orbiting icons" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=azrul16&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./profile/cards/04-stats.svg" width="49%" alt="GitHub statistics" />
+  <img src="./profile/cards/04-languages.svg" width="49%" alt="Most used languages" />
 </p>
-
----
-
-## Codeforces Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/azrul16/cf-stats/main/output/light_card.svg" alt="Codeforces Stats" />
+  <img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution streaks" />
 </p>
-
----
 
 <p align="center">
-  <i>Thanks for visiting my profile. Let's build something meaningful.</i>
+  <img src="./profile/cards/06-contributions.svg" width="100%" alt="Contribution Tetris" />
 </p>
+
+<p align="center">
+  <img src="./profile/cards/07-activity.svg" width="100%" alt="Contribution activity — last 60 days" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/08-trophies.svg" width="100%" alt="Profile trophy cabinet" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub achievements" />
+</p>
+
+<p align="center">
+  <a href="https://codeforces.com/profile/Azrul_Amaline"><img src="./profile/cards/10-coding.svg" width="100%" alt="Codeforces — Azrul_Amaline" /></a>
+</p>
+
+<p align="center">
+  <img src="./profile/cards/11-featured.svg" width="100%" alt="Selected projects from azrul.is-a.dev" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Azrul16/Mama-Bus-Koi-AFlutterBusTrackingMobileApp"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="Mama-Bus-Koi-AFlutterBusTrackingMobileApp" /></a>
+  <a href="https://github.com/Azrul16/DevDroid-android-code-editor"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="DevDroid-android-code-editor" /></a>
+  <a href="https://github.com/Azrul16/syncora-django-realtime-business-management-api"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="syncora-django-realtime-business-management-api" /></a>
+  <a href="https://github.com/Azrul16/researchlens-ai-rag-assistant"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="researchlens-ai-rag-assistant" /></a>
+  <a href="https://github.com/Azrul16/ROV-Commander-Flutter-App"><img src="./profile/cards/11-repo-5.svg" width="49%" alt="ROV-Commander-Flutter-App" /></a>
+  <a href="https://github.com/Azrul16/Schedula"><img src="./profile/cards/11-repo-6.svg" width="49%" alt="Schedula" /></a>
+  <a href="https://github.com/Azrul16/Researcher-WebBrowser"><img src="./profile/cards/11-repo-7.svg" width="49%" alt="Researcher-WebBrowser" /></a>
+</p>
+
+<p align="center">
+  <a href="https://azrul.is-a.dev">Explore my portfolio ↗</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Azrul16"><img src="./profile/cards/12-link-1-github.svg" width="13.4%" alt="GitHub" /></a>
+  <a href="mailto:azrul.amaline16@gmail.com"><img src="./profile/cards/12-link-2-email.svg" width="13.4%" alt="Email" /></a>
+  <a href="https://azrul.is-a.dev"><img src="./profile/cards/12-link-3-portfolio.svg" width="13.4%" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/azrul-amaline"><img src="./profile/cards/12-link-4-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@thirstybot69"><img src="./profile/cards/12-link-5-youtube.svg" width="13.4%" alt="YouTube" /></a>
+  <a href="https://fb.com/azrulamaline16"><img src="./profile/cards/12-link-6-facebook.svg" width="13.4%" alt="Facebook" /></a>
+  <a href="https://codeforces.com/profile/Azrul_Amaline"><img src="./profile/cards/12-link-7-codeforces.svg" width="13.4%" alt="Codeforces" /></a>
+</p>
+
+<p align="center">
+  <img src="./profile/cards/12-footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>
+
+<p align="center">
+  <sub>Last updated: Dec 02, 2026 at 09:30 AM (Bangladesh)</sub> &nbsp;·&nbsp; <a href="https://github.com/Azrul16/Azrul16/actions/workflows/profile-cards.yml"><img src="https://github.com/Azrul16/Azrul16/actions/workflows/profile-cards.yml/badge.svg?branch=main" alt="Refresh workflow status" /></a>
+</p>
+
+<p align="center">
+  <sub>Automatic refresh: every 15 minutes via cron-job.org; GitHub backup at 9:00 AM and 9:00 PM Bangladesh time</sub>
+</p>
+
+<p align="center"><sub>Animation design by <a href="https://github.com/lohithadamisetti123/lohithadamisetti123">Lohitha Damisetti</a> · Adapted for Azrul Amaline</sub></p>
+
+<!-- Refreshed from GitHub: 2026-12-02T03:30:34+00:00. Edit profile/config.json for custom overrides. -->
