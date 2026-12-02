@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Azrul16&amp;label=PROFILE%20VIEWS&amp;color=FF8A3D&amp;style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Azrul16&amp;label=Profile%20views&amp;color=ff8a3d&amp;style=flat-square" width="126" height="20" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -75,14 +75,4 @@
   <img src="./profile/cards/12-footer.svg" width="100%" alt="Thanks for stopping by" />
 </p>
 
-<p align="center">
-  <sub>Last updated: Dec 02, 2026 at 09:33 AM (Bangladesh)</sub> &nbsp;·&nbsp; <a href="https://github.com/Azrul16/Azrul16/actions/workflows/profile-cards.yml"><img src="https://github.com/Azrul16/Azrul16/actions/workflows/profile-cards.yml/badge.svg?branch=main" alt="Refresh workflow status" /></a>
-</p>
-
-<p align="center">
-  <sub>Automatic refresh: every 15 minutes via cron-job.org; GitHub backup at 9:00 AM and 9:00 PM Bangladesh time</sub>
-</p>
-
-<p align="center"><sub>Animation design by <a href="https://github.com/lohithadamisetti123/lohithadamisetti123">Lohitha Damisetti</a> · Adapted for Azrul Amaline</sub></p>
-
-<!-- Refreshed from GitHub: 2026-12-02T03:33:39+00:00. Edit profile/config.json for custom overrides. -->
+<!-- Refreshed from GitHub: 2026-12-02T03:42:18+00:00. Edit profile/config.json for custom overrides. -->

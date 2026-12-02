@@ -1,7 +1,5 @@
 """Personalize the upstream renderer without changing its animation timelines."""
-import os
 from html import escape
-from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
@@ -73,7 +71,7 @@ def readme(renderer, projects, links, refreshed):
     def row(content):
         return '<p align="center">\n  '+content+'\n</p>\n'
     parts = [row(image('01-header', renderer.NAME+' — GitHub profile')),
-             row(f'<img src="https://komarev.com/ghpvc/?username={renderer.USER}&amp;label=PROFILE%20VIEWS&amp;color=FF8A3D&amp;style=flat-square" alt="Profile views" />')]
+             row(f'<img src="https://komarev.com/ghpvc/?username={renderer.USER}&amp;label=Profile%20views&amp;color=ff8a3d&amp;style=flat-square" width="126" height="20" alt="Profile views" />')]
     for name, alt in [('02-about', 'About me — animated chat'), ('03-stack', 'Tech stack — orbiting icons')]:
         parts.append(row(image(name, alt)))
     parts.append(row(image('04-stats','GitHub statistics','49%')+'\n  '+image('04-languages','Most used languages','49%')))
@@ -95,14 +93,6 @@ def readme(renderer, projects, links, refreshed):
         width = f'{min(31, 94/len(links)):.1f}%'
         parts.append(row('\n  '.join(f'<a href="{escape(url, quote=True)}">{image(f"12-link-{i+1}-{label.lower()}", label, width)}</a>' for i,(_,label,url) in enumerate(links))))
     parts.append(row(image('12-footer','Thanks for stopping by')))
-    local_time = datetime.fromisoformat(refreshed).astimezone(timezone(timedelta(hours=6)))
-    updated = local_time.strftime('%b %d, %Y at %I:%M %p')
-    repository = os.environ.get('GITHUB_REPOSITORY', 'Azrul16/Azrul16')
-    workflow = f'https://github.com/{repository}/actions/workflows/profile-cards.yml'
-    parts.append(row('<sub>Last updated: '+escape(updated)+' (Bangladesh)</sub> &nbsp;·&nbsp; '
-                     f'<a href="{workflow}"><img src="{workflow}/badge.svg?branch=main" alt="Refresh workflow status" /></a>'))
-    parts.append(row('<sub>Automatic refresh: every 15 minutes via cron-job.org; GitHub backup at 9:00 AM and 9:00 PM Bangladesh time</sub>'))
-    parts.append('<p align="center"><sub>Animation design by <a href="https://github.com/lohithadamisetti123/lohithadamisetti123">Lohitha Damisetti</a> · Adapted for '+escape(renderer.NAME)+'</sub></p>\n')
     parts.append(f'<!-- Refreshed from GitHub: {refreshed}. Edit profile/config.json for custom overrides. -->\n')
     return '\n'.join(parts)
 

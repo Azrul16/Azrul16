@@ -11,6 +11,14 @@ import render
 
 
 class ProfileTests(unittest.TestCase):
+    def test_readme_omits_removed_footer_on_future_refreshes(self):
+        markdown = build.readme(render, [], [], '2026-12-02T03:30:00+00:00')
+        for removed in ['Last updated:', 'Automatic refresh:', 'Animation design by', 'Refresh workflow status']:
+            self.assertNotIn(removed, markdown)
+        self.assertIn('12-footer.svg', markdown)
+        self.assertIn('alt="Profile views"', markdown)
+        self.assertIn('username='+render.USER, markdown)
+
     def test_codeforces_exact_values_and_paginated_unique_problems(self):
         import json
         from urllib.parse import urlparse, parse_qs
