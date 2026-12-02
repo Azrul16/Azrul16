@@ -1,0 +1,82 @@
+GITHUB PROFILE AUTO-REFRESH: TOKEN RENEWAL
+========================================
+
+Repository: https://github.com/Azrul16/Azrul16
+Scheduler: https://console.cron-job.org/
+GitHub tokens: https://github.com/settings/personal-access-tokens
+Workflow runs: https://github.com/Azrul16/Azrul16/actions/workflows/profile-cards.yml
+
+WHEN TO RENEW
+-------------
+Check the expiration date of the GitHub token currently used by cron-job.org.
+Create a calendar reminder one week before that date. This text file is a
+reference, not an automatic reminder. Update the reminder after each renewal.
+The expiration of an older token does not necessarily match the active token.
+
+RENEWAL STEPS
+-------------
+1. Open GitHub tokens using the link above.
+2. Generate a new fine-grained personal access token:
+   - Name: GitHub profile refresh scheduler
+   - Resource owner: Azrul16
+   - Expiration: choose a date you can track (for example, 90 days).
+   - Repository access: Only select repositories -> Azrul16/Azrul16.
+   - Repository permissions: Actions -> Read and write.
+   - Metadata -> Read-only is included automatically.
+   Do not select only "Public repositories": that option is read-only.
+3. Copy the complete token directly from GitHub.
+4. Sign in to cron-job.org and edit "Refresh GitHub profile".
+5. In Advanced -> Headers, replace the Authorization value with:
+
+   Bearer YOUR_NEW_GITHUB_TOKEN
+
+   Keep one space after Bearer. Replace the placeholder with the entire token.
+6. Save the job, then run a test.
+7. HTTP 204 No Content means GitHub accepted the trigger.
+8. Open Workflow runs and wait for the new workflow_dispatch run to succeed.
+   Confirm its commit refreshed README.md and profile/cards/.
+9. Once the replacement works, revoke the old scheduler token in GitHub.
+10. Record the new expiration in your calendar and enable cron-job.org failure
+    notifications. Do not put the token itself in this file or in the calendar.
+
+CRON-JOB.ORG SETTINGS TO KEEP
+----------------------------
+Enabled: Yes
+Schedule: Every 15 minutes
+Cron expression: */15 * * * *
+Time zone: Asia/Dhaka
+URL: https://api.github.com/repos/Azrul16/Azrul16/actions/workflows/profile-cards.yml/dispatches
+Request method: POST
+Request body: {"ref":"main"}
+HTTP username/password authentication: Off
+
+Headers:
+  Authorization: Bearer YOUR_NEW_GITHUB_TOKEN
+  Accept: application/vnd.github+json
+  Content-Type: application/json
+  X-GitHub-Api-Version: 2022-11-28
+
+The native GitHub schedule is a backup at 9:00 AM and 9:00 PM Bangladesh time.
+It uses GitHub's built-in workflow token, not the external scheduler's token.
+
+IF A TEST FAILS
+---------------
+401: Check that the complete token was copied and is not expired or revoked.
+403 with "Resource not accessible by personal access token": verify that
+    Azrul16/Azrul16 is selected and Actions has Read and write permission.
+403 or 429 mentioning a rate limit: follow GitHub's retry/reset instructions.
+404: Check the repository URL, workflow filename, and token repository access.
+422: Check POST body {"ref":"main"} and that main is the correct branch.
+204 but no updated cards: inspect the workflow run; a successful dispatch does
+    not guarantee the rendering and commit steps succeeded.
+
+Enable "Save responses in job history" to inspect response bodies when needed.
+Never share Authorization values in screenshots, chat, source files, or commits.
+Revoke any token that is accidentally exposed.
+
+API VERSION MAINTENANCE
+-----------------------
+The currently configured API version is 2022-11-28. GitHub's response headers
+announce its sunset as March 10, 2028. Before then, check the API version guide
+and update the cron-job.org header to a supported version, then test again.
+https://docs.github.com/en/rest/about-the-rest-api/api-versions
